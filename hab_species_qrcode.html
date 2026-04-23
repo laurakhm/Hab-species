@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAB Species List</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --accent: #2d5a3d;
+    --accent-light: #e8f0eb;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+    --border: #d1cfc8;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    line-height: 1.8;
+    min-height: 100vh;
+  }
+
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+  }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+    opacity: 0.75;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .card-header {
+    background: var(--accent-light);
+    border-bottom: 1px solid var(--border);
+    padding: 0.8rem 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .card-header .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .card-header h2 {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .card-body {
+    padding: 1rem 1.25rem 1.25rem;
+    columns: 2;
+    column-gap: 2rem;
+  }
+
+  @media (max-width: 500px) {
+    .card-body { columns: 1; }
+  }
+
+  .card-body ul {
+    list-style: none;
+    break-inside: avoid;
+  }
+
+  .card-body li {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--text);
+    padding: 3px 0;
+    border-bottom: 1px solid #f0ede8;
+  }
+
+  .card-body li:last-child { border-bottom: none; }
+
+  .card.all .card-header { background: var(--accent); }
+  .card.all .card-header .dot { background: #fff; }
+  .card.all .card-header h2 { color: #fff; }
+  .card.all .card-body { columns: 1; }
+
+  footer {
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>HAB Species Detection List</h1>
+  <p>Distribution across detection methods</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species only in V4</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Alexandrium fragae</li>
+        <li>Alexandrium ogatae</li>
+        <li>Alexandrium tamarense</li>
+        <li>Amphidoma languida</li>
+        <li>Azadinium dexteroporum</li>
+        <li>Azadinium spinosum</li>
+        <li>Gambierdiscus balechii</li>
+        <li>Gonyaulax bohaiensis</li>
+        <li>Heterosigma akashiwo</li>
+        <li>Phaeocystis pouchetii</li>
+        <li>Phalacroma mitra</li>
+        <li>Prorocentrum lima</li>
+        <li>Prorocentrum rhathymum</li>
+        <li>Pseudo-nitzschia galaxiae</li>
+        <li>Prymnesium polylepis</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species only in V9</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Coolia tropicalis</li>
+        <li>Dinophysis acuta</li>
+        <li>Dinophysis fortii</li>
+        <li>Dinophysis infundibulus</li>
+        <li>Fibrocapsa japonica</li>
+        <li>Gambierdiscus belizeanus</li>
+        <li>Karenia mikimotoi</li>
+        <li>Pfiesteria shumwayae</li>
+        <li>Pseudo-nitzschia calliantha</li>
+        <li>Prymnesium parvum</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species only in Light Microscopy</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Dinophysis norvegica</li>
+        <li>Gonyaulax spinifera</li>
+        <li>Prorocentrum concavum</li>
+        <li>Pseudo-nitzschia granii</li>
+        <li>Pseudo-nitzschia multistriata</li>
+        <li>Pseudo-nitzschia subcurvata</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species present in V4 and V9</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Akashiwo sanguinea</li>
+        <li>Alexandrium affine</li>
+        <li>Alexandrium andersonii</li>
+        <li>Alexandrium catenella</li>
+        <li>Alexandrium hiranoi</li>
+        <li>Alexandrium leei</li>
+        <li>Alexandrium minutum</li>
+        <li>Alexandrium tamiyavanichii</li>
+        <li>Amphidinium gibbosum</li>
+        <li>Amphidinium massartii</li>
+        <li>Chrysochromulina leadbeateri</li>
+        <li>Gambierdiscus carpenteri</li>
+        <li>Gymnodinium catenatum</li>
+        <li>Karenia brevis</li>
+        <li>Karlodinium veneficum</li>
+        <li>Margalefidinium fulvescens</li>
+        <li>Margalefidinium polykrikoides</li>
+        <li>Ostreopsis ovata</li>
+        <li>Pseudo-nitzschia australis</li>
+        <li>Pseudo-nitzschia cuspidata</li>
+        <li>Pseudo-nitzschia multiseries</li>
+        <li>Pseudo-nitzschia seriata</li>
+        <li>Pseudochattonella verruculosa</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species present in V4 and Light Microscopy</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Centrodinium punctatum</li>
+        <li>Phalacroma rotundatum</li>
+        <li>Pseudo-nitzschia pseudodelicatissima</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header"><span class="dot"></span><h2>Species present in V9 and Light Microscopy</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Alexandrium ostenfeldii</li>
+        <li>Dinophysis caudata</li>
+        <li>Prorocentrum cordatum</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card all">
+    <div class="card-header"><span class="dot"></span><h2>Species present in all datasets</h2></div>
+    <div class="card-body">
+      <ul>
+        <li>Dinophysis acuminata</li>
+        <li>Phaeocystis globosa</li>
+        <li>Protoceratium reticulatum</li>
+        <li>Pseudo-nitzschia delicatissima</li>
+        <li>Pseudo-nitzschia fraudulenta</li>
+      </ul>
+    </div>
+  </div>
+
+</main>
+
+<footer>HAB Species Detection — exported list</footer>
+
+</body>
+</html>
